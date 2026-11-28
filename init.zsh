@@ -55,7 +55,7 @@ p6df::modules::helm::langs() {
 
   helm repo add bitnami https://charts.bitnami.com/bitnami
   helm repo add jenkinsci https://charts.jenkins.io
-  helm repo add kubernetes-dashboard https://kubernetes.github.io/dashboard
+  helm repo add kubernetes-dashboard https://kubernetes-retired.github.io/dashboard
   helm repo add nginx https://helm.nginx.com/stable
   helm repo add prometheus https://prometheus-community.github.io/helm-charts
   helm repo add stable https://charts.helm.sh/stable
